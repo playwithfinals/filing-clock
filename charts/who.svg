@@ -1,54 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 728" width="720" height="728" role="img" aria-labelledby="t d">
 <title id="t">Who filed the most?</title>
-<desc id="d">Filings per company, last 90 days. META: 76, WMT: 60, GOOGL: 59, MSFT: 53, NFLX: 46, PLTR: 43, DIS: 40, AAPL: 37, AMZN: 36, NDAQ: 36, AMD: 32, NVDA: 31, RKLB: 30, TSLA: 30, TTWO: 26, UBER: 25, SPCX: 14, COIN: 13, INTC: 6</desc>
+<desc id="d">Filings per company, last 90 days. META: 76, GOOGL: 60, MSFT: 53, WMT: 50, PLTR: 43, DIS: 40, AMZN: 36, NDAQ: 36, NFLX: 36, AAPL: 34, AMD: 32, NVDA: 31, TSLA: 30, RKLB: 29, TTWO: 27, UBER: 25, SPCX: 14, COIN: 11, INTC: 7</desc>
 <rect x="0.5" y="0.5" width="719" height="727" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="28.0" y="42.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="22" fill="#e6edf3" text-anchor="start" font-weight="bold">Who filed the most?</text>
 <text x="28.0" y="66.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="start" font-weight="normal">Filings per company, last 90 days</text>
 <text x="214.0" y="113.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">META</text>
 <rect x="226" y="96" width="400.0" height="22" rx="4" fill="#58a6ff"/>
 <text x="634.0" y="113.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">76</text>
-<text x="214.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">WMT</text>
+<text x="214.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">GOOGL</text>
 <rect x="226" y="128" width="315.8" height="22" rx="4" fill="#58a6ff"/>
 <text x="549.8" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">60</text>
-<text x="214.0" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">GOOGL</text>
-<rect x="226" y="160" width="310.5" height="22" rx="4" fill="#58a6ff"/>
-<text x="544.5" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">59</text>
-<text x="214.0" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">MSFT</text>
-<rect x="226" y="192" width="278.9" height="22" rx="4" fill="#58a6ff"/>
-<text x="512.9" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">53</text>
-<text x="214.0" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">NFLX</text>
-<rect x="226" y="224" width="242.1" height="22" rx="4" fill="#58a6ff"/>
-<text x="476.1" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">46</text>
-<text x="214.0" y="273.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">PLTR</text>
-<rect x="226" y="256" width="226.3" height="22" rx="4" fill="#58a6ff"/>
-<text x="460.3" y="273.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">43</text>
-<text x="214.0" y="305.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">DIS</text>
-<rect x="226" y="288" width="210.5" height="22" rx="4" fill="#58a6ff"/>
-<text x="444.5" y="305.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">40</text>
-<text x="214.0" y="337.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">AAPL</text>
-<rect x="226" y="320" width="194.7" height="22" rx="4" fill="#58a6ff"/>
-<text x="428.7" y="337.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">37</text>
-<text x="214.0" y="369.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">AMZN</text>
+<text x="214.0" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">MSFT</text>
+<rect x="226" y="160" width="278.9" height="22" rx="4" fill="#58a6ff"/>
+<text x="512.9" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">53</text>
+<text x="214.0" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">WMT</text>
+<rect x="226" y="192" width="263.2" height="22" rx="4" fill="#58a6ff"/>
+<text x="497.2" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">50</text>
+<text x="214.0" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">PLTR</text>
+<rect x="226" y="224" width="226.3" height="22" rx="4" fill="#58a6ff"/>
+<text x="460.3" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">43</text>
+<text x="214.0" y="273.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">DIS</text>
+<rect x="226" y="256" width="210.5" height="22" rx="4" fill="#58a6ff"/>
+<text x="444.5" y="273.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">40</text>
+<text x="214.0" y="305.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">AMZN</text>
+<rect x="226" y="288" width="189.5" height="22" rx="4" fill="#58a6ff"/>
+<text x="423.5" y="305.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">36</text>
+<text x="214.0" y="337.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">NDAQ</text>
+<rect x="226" y="320" width="189.5" height="22" rx="4" fill="#58a6ff"/>
+<text x="423.5" y="337.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">36</text>
+<text x="214.0" y="369.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">NFLX</text>
 <rect x="226" y="352" width="189.5" height="22" rx="4" fill="#58a6ff"/>
 <text x="423.5" y="369.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">36</text>
-<text x="214.0" y="401.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">NDAQ</text>
-<rect x="226" y="384" width="189.5" height="22" rx="4" fill="#58a6ff"/>
-<text x="423.5" y="401.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">36</text>
+<text x="214.0" y="401.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">AAPL</text>
+<rect x="226" y="384" width="178.9" height="22" rx="4" fill="#58a6ff"/>
+<text x="412.9" y="401.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">34</text>
 <text x="214.0" y="433.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">AMD</text>
 <rect x="226" y="416" width="168.4" height="22" rx="4" fill="#58a6ff"/>
 <text x="402.4" y="433.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">32</text>
 <text x="214.0" y="465.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">NVDA</text>
 <rect x="226" y="448" width="163.2" height="22" rx="4" fill="#58a6ff"/>
 <text x="397.2" y="465.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">31</text>
-<text x="214.0" y="497.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">RKLB</text>
+<text x="214.0" y="497.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">TSLA</text>
 <rect x="226" y="480" width="157.9" height="22" rx="4" fill="#58a6ff"/>
 <text x="391.9" y="497.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">30</text>
-<text x="214.0" y="529.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">TSLA</text>
-<rect x="226" y="512" width="157.9" height="22" rx="4" fill="#58a6ff"/>
-<text x="391.9" y="529.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">30</text>
+<text x="214.0" y="529.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">RKLB</text>
+<rect x="226" y="512" width="152.6" height="22" rx="4" fill="#58a6ff"/>
+<text x="386.6" y="529.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">29</text>
 <text x="214.0" y="561.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">TTWO</text>
-<rect x="226" y="544" width="136.8" height="22" rx="4" fill="#58a6ff"/>
-<text x="370.8" y="561.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">26</text>
+<rect x="226" y="544" width="142.1" height="22" rx="4" fill="#58a6ff"/>
+<text x="376.1" y="561.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">27</text>
 <text x="214.0" y="593.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">UBER</text>
 <rect x="226" y="576" width="131.6" height="22" rx="4" fill="#58a6ff"/>
 <text x="365.6" y="593.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">25</text>
@@ -56,9 +56,9 @@
 <rect x="226" y="608" width="73.7" height="22" rx="4" fill="#58a6ff"/>
 <text x="307.7" y="625.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">14</text>
 <text x="214.0" y="657.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">COIN</text>
-<rect x="226" y="640" width="68.4" height="22" rx="4" fill="#58a6ff"/>
-<text x="302.4" y="657.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">13</text>
+<rect x="226" y="640" width="57.9" height="22" rx="4" fill="#58a6ff"/>
+<text x="291.9" y="657.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">11</text>
 <text x="214.0" y="689.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">INTC</text>
-<rect x="226" y="672" width="31.6" height="22" rx="4" fill="#58a6ff"/>
-<text x="265.6" y="689.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">6</text>
+<rect x="226" y="672" width="36.8" height="22" rx="4" fill="#58a6ff"/>
+<text x="270.8" y="689.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">7</text>
 </svg>

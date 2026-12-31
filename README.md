@@ -17,46 +17,46 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 ## Right now
 
 <!-- live:start -->
-**Newest filing:** SPCX, insider trade (4), Dec 30, 9:45 pm New York time.
+**Newest filing:** GOOGL, insider trade (4), Dec 31, 5:36 pm New York time.
 
 **The latest filings**
 
 | New York time | Company | What | |
 |---|---|---|---|
+| Dec 31, 5:36 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/xslF345X06/ownership.xml) |
+| Dec 31, 4:09 pm | TTWO | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/946581/000094658126000116/xslF345X06/form4.xml) |
+| Dec 31, 4:07 pm | INTC | company news (8-K) | [open](https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm) |
+| Dec 31, 4:07 pm | GOOGL | plan to sell shares (144) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000192109426001379/xsl144X01/primary_doc.xml) |
 | Dec 30, 9:45 pm | SPCX | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml) |
 | Dec 30, 6:46 pm | META | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/xslF345X06/ownership.xml) |
 | Dec 30, 6:30 pm | AAPL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/xslF345X06/form4.xml) |
 | Dec 30, 4:16 pm | PLTR | plan to sell shares (144) | [open](https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml) |
 | Dec 29, 9:18 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/xslF345X06/ownership.xml) |
 | Dec 29, 9:18 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/xslF345X06/ownership.xml) |
-| Dec 29, 9:18 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513821/xslF345X06/ownership.xml) |
-| Dec 29, 9:17 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513820/xslF345X06/ownership.xml) |
-| Dec 29, 9:17 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513819/xslF345X06/ownership.xml) |
-| Dec 29, 9:16 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513818/xslF345X06/ownership.xml) |
 
 **The companies at a glance** (last 90 days)
 
 | Company | Last 90 days | Today | Today vs usual | Rhythm |
 |---|---|---|---|---|
 | META (Meta Platforms, Inc.) | 76 | 0 | none yet | mixed (+0.18) |
-| WMT (Walmart Inc.) | 60 | 0 | none yet | bursty (+0.31) |
-| GOOGL (Alphabet Inc.) | 59 | 0 | none yet | bursty (+0.37) |
+| GOOGL (Alphabet Inc.) | 60 | 2 | busier than 85% of weekdays | bursty (+0.39) |
 | MSFT (MICROSOFT CORP) | 53 | 0 | none yet | mixed (+0.26) |
-| NFLX (NETFLIX INC) | 46 | 0 | none yet | bursty (+0.51) |
+| WMT (Walmart Inc.) | 50 | 0 | none yet | mixed (+0.28) |
 | PLTR (Palantir Technologies Inc.) | 43 | 0 | none yet | mixed (+0.21) |
 | DIS (Walt Disney Co) | 40 | 0 | none yet | mixed (+0.30) |
-| AAPL (Apple Inc.) | 37 | 0 | none yet | mixed (-0.02) |
 | AMZN (AMAZON COM INC) | 36 | 0 | none yet | bursty (+0.42) |
 | NDAQ (NASDAQ, INC.) | 36 | 0 | none yet | mixed (+0.15) |
+| NFLX (NETFLIX INC) | 36 | 0 | none yet | bursty (+0.51) |
+| AAPL (Apple Inc.) | 34 | 0 | none yet | mixed (-0.04) |
 | AMD (ADVANCED MICRO DEVICES INC) | 32 | 0 | none yet | bursty (+0.31) |
 | NVDA (NVIDIA CORP) | 31 | 0 | none yet | mixed (+0.29) |
-| RKLB (Rocket Lab Corp) | 30 | 0 | none yet | mixed (+0.27) |
 | TSLA (Tesla, Inc.) | 30 | 0 | none yet | mixed (+0.02) |
-| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 26 | 0 | none yet | mixed (+0.18) |
+| RKLB (Rocket Lab Corp) | 29 | 0 | none yet | bursty (+0.30) |
+| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 27 | 1 | busier than 85% of weekdays | mixed (+0.18) |
 | UBER (Uber Technologies, Inc) | 25 | 0 | none yet | bursty (+0.39) |
 | SPCX (SPACE EXPLORATION TECHNOLOGIES CORP) | 14 | 0 | none yet | not enough filings yet |
-| COIN (Coinbase Global, Inc.) | 13 | 0 | none yet | not enough filings yet |
-| INTC (INTEL CORP) | 6 | 0 | none yet | not enough filings yet |
+| COIN (Coinbase Global, Inc.) | 11 | 0 | none yet | not enough filings yet |
+| INTC (INTEL CORP) | 7 | 1 | busier than 96% of weekdays | not enough filings yet |
 <!-- live:end -->
 
 *This part is rewritten by the script every time something new arrives.*

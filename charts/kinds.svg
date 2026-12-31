@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" width="720" height="280" role="img" aria-labelledby="t d">
 <title id="t">What are they filing?</title>
-<desc id="d">Filings by kind, last 90 days. Company news (8-K): 60, Insider trades (Form 4): 385, Reports (10-Q, 10-K): 19, Plans to sell shares (144): 131, Everything else: 98</desc>
+<desc id="d">Filings by kind, last 90 days. Company news (8-K): 60, Insider trades (Form 4): 365, Reports (10-Q, 10-K): 19, Plans to sell shares (144): 128, Everything else: 98</desc>
 <rect x="0.5" y="0.5" width="719" height="279" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="28.0" y="42.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="22" fill="#e6edf3" text-anchor="start" font-weight="bold">What are they filing?</text>
 <text x="28.0" y="66.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="start" font-weight="normal">Filings by kind, last 90 days</text>
 <text x="214.0" y="113.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">Company news (8-K)</text>
-<rect x="226" y="96" width="62.3" height="22" rx="4" fill="#f0883e"/>
-<text x="296.3" y="113.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">60</text>
+<rect x="226" y="96" width="65.8" height="22" rx="4" fill="#f0883e"/>
+<text x="299.8" y="113.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">60</text>
 <text x="214.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">Insider trades (Form 4)</text>
 <rect x="226" y="128" width="400.0" height="22" rx="4" fill="#58a6ff"/>
-<text x="634.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">385</text>
+<text x="634.0" y="145.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">365</text>
 <text x="214.0" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">Reports (10-Q, 10-K)</text>
-<rect x="226" y="160" width="19.7" height="22" rx="4" fill="#58a6ff"/>
-<text x="253.7" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">19</text>
+<rect x="226" y="160" width="20.8" height="22" rx="4" fill="#58a6ff"/>
+<text x="254.8" y="177.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">19</text>
 <text x="214.0" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">Plans to sell shares (144)</text>
-<rect x="226" y="192" width="136.1" height="22" rx="4" fill="#58a6ff"/>
-<text x="370.1" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">131</text>
+<rect x="226" y="192" width="140.3" height="22" rx="4" fill="#58a6ff"/>
+<text x="374.3" y="209.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">128</text>
 <text x="214.0" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#e6edf3" text-anchor="end" font-weight="normal">Everything else</text>
-<rect x="226" y="224" width="101.8" height="22" rx="4" fill="#21262d"/>
-<text x="335.8" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">98</text>
+<rect x="226" y="224" width="107.4" height="22" rx="4" fill="#21262d"/>
+<text x="341.4" y="241.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="14" fill="#8b949e" text-anchor="start" font-weight="normal">98</text>
 </svg>
