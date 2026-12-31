@@ -1,0 +1,21 @@
+# One ticker per line. Add or remove companies here and everything else follows.
+# A ticker the SEC doesn't know is skipped with a warning, so a typo can't break the update.
+AAPL   # Apple
+MSFT   # Microsoft
+NVDA   # Nvidia
+GOOGL  # Alphabet (Google)
+AMZN   # Amazon
+META   # Meta
+TSLA   # Tesla
+NFLX   # Netflix
+WMT    # Walmart
+TTWO   # Take-Two Interactive (Rockstar Games)
+AMD    # AMD
+INTC   # Intel
+PLTR   # Palantir
+RKLB   # Rocket Lab (space)
+COIN   # Coinbase
+NDAQ   # Nasdaq, Inc. (the company that runs the Nasdaq exchange)
+DIS    # Disney
+UBER   # Uber
+SPCX   # SpaceX (filed its IPO paperwork in May 2026; picked up automatically once the SEC's list has it)

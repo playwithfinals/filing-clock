@@ -1,0 +1,19 @@
+[project]
+name = "filing-clock"
+version = "0.1.0"
+description = "When do the big US companies talk to the SEC? A self-updating clock built from official SEC data."
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools]
+packages = ["filingclock"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
