@@ -39,9 +39,9 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 | Company | Last 90 days | Today | Today vs usual | Rhythm |
 |---|---|---|---|---|
 | META (Meta Platforms, Inc.) | 76 | 0 | none yet | mixed (+0.18) |
-| GOOGL (Alphabet Inc.) | 60 | 2 | busier than 85% of weekdays | bursty (+0.39) |
+| GOOGL (Alphabet Inc.) | 60 | 0 | none yet | bursty (+0.39) |
 | MSFT (MICROSOFT CORP) | 53 | 0 | none yet | mixed (+0.26) |
-| WMT (Walmart Inc.) | 51 | 1 | busier than 69% of weekdays | mixed (+0.27) |
+| WMT (Walmart Inc.) | 51 | 0 | none yet | mixed (+0.27) |
 | PLTR (Palantir Technologies Inc.) | 43 | 0 | none yet | mixed (+0.21) |
 | DIS (Walt Disney Co) | 40 | 0 | none yet | mixed (+0.30) |
 | AMZN (AMAZON COM INC) | 36 | 0 | none yet | bursty (+0.42) |
@@ -52,11 +52,11 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 | NVDA (NVIDIA CORP) | 31 | 0 | none yet | mixed (+0.29) |
 | TSLA (Tesla, Inc.) | 30 | 0 | none yet | mixed (+0.02) |
 | RKLB (Rocket Lab Corp) | 29 | 0 | none yet | bursty (+0.30) |
-| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 27 | 1 | busier than 85% of weekdays | mixed (+0.18) |
+| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 27 | 0 | none yet | mixed (+0.18) |
 | UBER (Uber Technologies, Inc) | 25 | 0 | none yet | bursty (+0.39) |
 | SPCX (SPACE EXPLORATION TECHNOLOGIES CORP) | 14 | 0 | none yet | not enough filings yet |
 | COIN (Coinbase Global, Inc.) | 11 | 0 | none yet | not enough filings yet |
-| INTC (INTEL CORP) | 7 | 1 | busier than 96% of weekdays | not enough filings yet |
+| INTC (INTEL CORP) | 7 | 0 | none yet | not enough filings yet |
 <!-- live:end -->
 
 *This part is rewritten by the script every time something new arrives.*
