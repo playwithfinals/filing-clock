@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 750" width="720" height="750" role="img" aria-labelledby="t d">
 <title id="t">Filings by time of day</title>
-<desc id="d">A 24-hour clock of 670 SEC filings.</desc>
+<desc id="d">A 24-hour clock of 671 SEC filings.</desc>
 <rect x="0.5" y="0.5" width="719" height="749" rx="12" fill="#0d1117" stroke="#30363d"/>
 <text x="28.0" y="42.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="22" fill="#e6edf3" text-anchor="start" font-weight="bold">When do big companies talk to the SEC?</text>
 <text x="28.0" y="66.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="start" font-weight="normal">Filings per half hour, New York time, last 90 days</text>
@@ -49,7 +49,7 @@
 <path d="M 282.5 354.3 L 248.8 334.5 A 129.1 129.1 0 0 1 256.9 322.3 L 288.1 345.8 A 90.0 90.0 0 0 0 282.5 354.3 Z" fill="#58a6ff"/>
 <path d="M 289.1 344.6 L 282.4 339.4 A 98.4 98.4 0 0 1 289.8 331.0 L 295.8 336.9 A 90.0 90.0 0 0 0 289.1 344.6 Z" fill="#58a6ff"/>
 <path d="M 296.9 335.8 L 281.4 320.0 A 112.1 112.1 0 0 1 291.0 311.6 L 304.6 329.1 A 90.0 90.0 0 0 0 296.9 335.8 Z" fill="#58a6ff"/>
-<path d="M 305.8 328.1 L 291.6 309.2 A 113.7 113.7 0 0 1 302.3 302.0 L 314.3 322.5 A 90.0 90.0 0 0 0 305.8 328.1 Z" fill="#58a6ff"/>
+<path d="M 305.8 328.1 L 291.1 308.5 A 114.5 114.5 0 0 1 301.9 301.3 L 314.3 322.5 A 90.0 90.0 0 0 0 305.8 328.1 Z" fill="#58a6ff"/>
 <path d="M 315.7 321.7 L 314.2 319.1 A 93.0 93.0 0 0 1 323.7 314.4 L 324.8 317.2 A 90.0 90.0 0 0 0 315.7 321.7 Z" fill="#21262d"/>
 <path d="M 326.3 316.6 L 325.2 313.8 A 93.0 93.0 0 0 1 335.1 310.4 L 335.9 313.3 A 90.0 90.0 0 0 0 326.3 316.6 Z" fill="#21262d"/>
 <path d="M 337.5 312.9 L 336.7 310.0 A 93.0 93.0 0 0 1 347.1 307.9 L 347.5 310.9 A 90.0 90.0 0 0 0 337.5 312.9 Z" fill="#21262d"/>
@@ -63,7 +63,7 @@
 <text x="84.0" y="405.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="middle" font-weight="normal">6 pm</text>
 <text x="164.8" y="209.8" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="middle" font-weight="normal">9 pm</text>
 <text x="360.0" y="384.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12" fill="#8b949e" text-anchor="middle" font-weight="normal">New York</text>
-<text x="360.0" y="416.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="34" fill="#e6edf3" text-anchor="middle" font-weight="bold">670</text>
+<text x="360.0" y="416.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="34" fill="#e6edf3" text-anchor="middle" font-weight="bold">671</text>
 <text x="360.0" y="436.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="12" fill="#8b949e" text-anchor="middle" font-weight="normal">filings</text>
 <rect x="28" y="716" width="14" height="14" rx="3" fill="#f0883e"/>
 <text x="50.0" y="728.0" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, 'DejaVu Sans', sans-serif" font-size="13" fill="#8b949e" text-anchor="start" font-weight="normal">stock market open (9:30 am to 4 pm)</text>

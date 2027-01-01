@@ -17,12 +17,13 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 ## Right now
 
 <!-- live:start -->
-**Newest filing:** GOOGL, insider trade (4), Dec 31, 5:36 pm New York time.
+**Newest filing:** WMT, insider trade (4), Dec 31, 9:31 pm New York time.
 
 **The latest filings**
 
 | New York time | Company | What | |
 |---|---|---|---|
+| Dec 31, 9:31 pm | WMT | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/104169/000205830926000025/xslF345X06/wk-form4_1798770671.xml) |
 | Dec 31, 5:36 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526516472/xslF345X06/ownership.xml) |
 | Dec 31, 4:09 pm | TTWO | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/946581/000094658126000116/xslF345X06/form4.xml) |
 | Dec 31, 4:07 pm | INTC | company news (8-K) | [open](https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/intc-20261224.htm) |
@@ -32,7 +33,6 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 | Dec 30, 6:30 pm | AAPL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/xslF345X06/form4.xml) |
 | Dec 30, 4:16 pm | PLTR | plan to sell shares (144) | [open](https://www.sec.gov/Archives/edgar/data/1321655/000195004726012740/xsl144X01/primary_doc.xml) |
 | Dec 29, 9:18 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513823/xslF345X06/ownership.xml) |
-| Dec 29, 9:18 pm | GOOGL | insider trade (4) | [open](https://www.sec.gov/Archives/edgar/data/1652044/000119312526513822/xslF345X06/ownership.xml) |
 
 **The companies at a glance** (last 90 days)
 
@@ -41,7 +41,7 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 | META (Meta Platforms, Inc.) | 76 | 0 | none yet | mixed (+0.18) |
 | GOOGL (Alphabet Inc.) | 60 | 2 | busier than 85% of weekdays | bursty (+0.39) |
 | MSFT (MICROSOFT CORP) | 53 | 0 | none yet | mixed (+0.26) |
-| WMT (Walmart Inc.) | 50 | 0 | none yet | mixed (+0.28) |
+| WMT (Walmart Inc.) | 51 | 1 | busier than 69% of weekdays | mixed (+0.27) |
 | PLTR (Palantir Technologies Inc.) | 43 | 0 | none yet | mixed (+0.21) |
 | DIS (Walt Disney Co) | 40 | 0 | none yet | mixed (+0.30) |
 | AMZN (AMAZON COM INC) | 36 | 0 | none yet | bursty (+0.42) |
