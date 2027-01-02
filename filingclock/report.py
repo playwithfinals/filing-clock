@@ -101,6 +101,15 @@ def glance_table(
     return "\n".join(lines)
 
 
+def today_line(rows: list[dict], tickers: list[str], now: datetime) -> str:
+    """How busy is today? One line, counted across all the watched companies."""
+    if not sec_open_on(now.astimezone(NEW_YORK).date()):
+        return "💤 SEC closed today"
+    count = sum(stats.today_count(rows, t, now) for t in tickers)
+    mood = "☀️ Calm day" if count < 5 else "🌤️ Normal day" if count < 15 else "⛈️ Filing storm"
+    return f"{mood}: {count} filing{'' if count == 1 else 's'} so far today"
+
+
 def live_block(
     rows: list[dict], companies: dict[str, tuple[int, str]], tickers: list[str], now: datetime, days: int
 ) -> str:
@@ -111,11 +120,12 @@ def live_block(
     return "\n\n".join(
         [
             f"**Newest filing:** {cell(newest['ticker'])}, {cell(what(newest['form']))}, {when} New York time.",
+            f"**Today in New York:** {now.astimezone(NEW_YORK):%A, %b %d, %Y}",
+            today_line(rows, tickers, now),
             "**The latest filings**\n\n" + latest_table(rows),
             f"**The companies at a glance** (last {days} days)\n\n" + glance_table(rows, companies, tickers, now, days),
         ]
     )
-
 
 def replace_block(readme: str, block: str) -> str | None:
     """Swap what sits between the two markers. None if the markers are missing."""
