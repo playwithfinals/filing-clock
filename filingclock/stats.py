@@ -6,7 +6,7 @@ from datetime import datetime, timedelta
 from itertools import pairwise
 from statistics import mean, pstdev
 
-from .times import NEW_YORK, parse_utc, stamp
+from .times import NEW_YORK, parse_utc, sec_open_on, stamp
 
 # The regular stock market session is 9:30 am to 4:00 pm New York time (Nasdaq's trading schedule).
 # In half-hour slots counted from midnight, that is slot 19 (9:30) up to slot 31 (3:30-4:00).
@@ -32,17 +32,20 @@ def half_hour_counts(rows: list[dict], now: datetime, days: int) -> list[int]:
 
 
 def weekday_counts(rows: list[dict], ticker: str, now: datetime, days: int) -> list[int]:
-    """Filings per weekday for one company, over the `days` days before today (New York dates)."""
-    today = now.astimezone(NEW_YORK).date()
+    """Filings for one company on each SEC working day in the `days` days before today (New York dates).
+    Each day is counted only up to the current time of day, so it compares fairly with today so far."""
+    local_now = now.astimezone(NEW_YORK)
+    today = local_now.date()
     per_day: dict = {}
     for row in rows:
         if row["ticker"] == ticker:
-            day = parse_utc(row["accepted_utc"]).astimezone(NEW_YORK).date()
-            per_day[day] = per_day.get(day, 0) + 1
+            local = parse_utc(row["accepted_utc"]).astimezone(NEW_YORK)
+            if local.time() <= local_now.time():
+                per_day[local.date()] = per_day.get(local.date(), 0) + 1
     counts = []
     for back in range(1, days + 1):
         day = today - timedelta(days=back)
-        if day.weekday() < 5:
+        if sec_open_on(day):
             counts.append(per_day.get(day, 0))
     return counts
 

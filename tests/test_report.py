@@ -52,7 +52,7 @@ def test_glance_table_says_what_today_looks_like():
     assert "| AAA (Alpha Inc.) | 2 | 1 | busier than" in table  # one filing today
     assert "| BBB (Beta Corp.) | 2 | 0 | none yet |" in table
     weekend = report.glance_table(ROWS, companies, ["AAA"], datetime(2026, 3, 21, 20, 0, tzinfo=UTC), 90)
-    assert "weekend" in weekend
+    assert "SEC closed" in weekend
 
 
 def test_live_block_and_markers():

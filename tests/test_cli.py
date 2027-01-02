@@ -57,7 +57,7 @@ def test_a_full_update_writes_data_charts_and_readme(root, capsys):
     readme = (root / "README.md").read_text()
     assert readme.startswith("# Title") and readme.endswith("the end\n")
     assert "**Newest filing:** BBB" in readme and "Mar 16, 4:04 pm New York time" in readme
-    assert "| AAA (Alpha Fund) | 1 | 1 | busier than 100% of weekdays |" in readme
+    assert "| AAA (Alpha Fund) | 1 | 1 | busier than 100% of days by this time |" in readme
 
 
 def test_running_again_changes_nothing_so_git_stays_quiet(root, capsys):

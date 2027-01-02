@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from . import stats
-from .times import NEW_YORK, nice, parse_utc
+from .times import NEW_YORK, nice, parse_utc, sec_open_on
 
 START, END = "<!-- live:start -->", "<!-- live:end -->"
 
@@ -79,21 +79,20 @@ def rhythm_word(value: float | None) -> str:
 def glance_table(
     rows: list[dict], companies: dict[str, tuple[int, str]], tickers: list[str], now: datetime, days: int
 ) -> str:
-    weekday = now.astimezone(NEW_YORK).weekday() < 5
+    sec_open = sec_open_on(now.astimezone(NEW_YORK).date())
     lines = [
         f"| Company | Last {days} days | Today | Today vs usual | Rhythm |",
         "|---|---|---|---|---|",
     ]
     for ticker, total in who_counts(rows, tickers, now, days):
         today = stats.today_count(rows, ticker, now)
-        if not weekday:
-            usual = "weekend"
+        if not sec_open:
+            usual = "SEC closed"
         elif today == 0:
             usual = "none yet"
         else:
-            usual = (
-                f"busier than {stats.percentile(stats.weekday_counts(rows, ticker, now, days), today):.0f}% of weekdays"
-            )
+            busier = stats.percentile(stats.weekday_counts(rows, ticker, now, days), today)
+            usual = f"busier than {busier:.0f}% of days by this time"
         name = companies.get(ticker, (0, ""))[1]
         lines.append(
             f"| {cell(ticker)} ({cell(name)}) | {total} | {today} | {usual} | "

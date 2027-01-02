@@ -1,8 +1,9 @@
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, date, datetime, timedelta
 
 import pytest
 
 from filingclock import stats
+from filingclock.times import sec_open_on
 
 NOW = datetime(2026, 3, 18, 20, 0, tzinfo=UTC)  # Wednesday, 4 pm in New York
 
@@ -60,3 +61,23 @@ def test_burstiness_matches_hand_calculation():
 def test_regular_filings_score_minus_one_and_too_few_filings_score_nothing():
     assert stats.burstiness(stamped([60] * 25), "A", NOW, 90) == pytest.approx(-1.0)
     assert stats.burstiness(stamped([60] * 19), "A", NOW, 90) is None
+
+
+def test_past_days_skip_holidays_and_stop_at_the_current_time():
+    now = datetime(2027, 1, 4, 15, 0, tzinfo=UTC)  # Monday, 10 am in New York
+    rows = [
+        {"ticker": "AAPL", "accepted_utc": "2026-12-31T14:00:00Z"},  # 9 am, counts
+        {"ticker": "AAPL", "accepted_utc": "2026-12-31T21:00:00Z"},  # 4 pm, too late in the day
+    ]
+    # the 4 days before: Jan 3 and 2 are a weekend, Jan 1 is a holiday, Dec 31 is left
+    assert stats.weekday_counts(rows, "AAPL", now, 4) == [1]
+
+
+def test_holiday_rules_work_for_later_years():
+    closed = [
+        date(2027, 12, 31),
+        date(2028, 11, 23),
+        date(2029, 5, 28),
+    ]  # observed New Year, Thanksgiving, Memorial Day
+    assert not any(sec_open_on(day) for day in closed)
+    assert sec_open_on(date(2028, 1, 3))  # an ordinary Monday

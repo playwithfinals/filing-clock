@@ -80,9 +80,9 @@ Download: [PNG](charts/kinds.png) or [SVG](charts/kinds.svg)
 
 ## Two small ideas I used
 
-**Today vs usual.** For each company I count today's filings and compare that with each of the last weekdays.
-"Busier than 87% of weekdays" means that today beat most of the past ones. Days that tie count as half, so a
-completely normal day lands near 50%.
+**Today vs usual.** For each company I count today's filings so far and compare that with past SEC working days,
+counted up to the same time of day. Weekends and holidays are left out. "Busier than 87% of days by this time" means
+that today beat most of the past ones. Days that tie count as half, so a completely normal day lands near 50%.
 
 **Rhythm.** Do a company's filings arrive evenly, or in bursts? I use the burstiness number from Goh and Barabasi
 (2008): B = (sigma - mu) / (sigma + mu), where mu is the average gap between filings and sigma is how much those gaps
