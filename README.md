@@ -19,6 +19,10 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 <!-- live:start -->
 **Newest filing:** WMT, insider trade (4), Dec 31, 9:31 pm New York time.
 
+**Today in New York:** Saturday, Jan 02, 2027
+
+💤 SEC closed today
+
 **The latest filings**
 
 | New York time | Company | What | |
