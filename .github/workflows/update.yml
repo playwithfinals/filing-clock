@@ -29,11 +29,9 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          if [ ! -f charts/clock.png ] || { [ "$(date -u +%H)" = "22" ] && [ "$(date -u +%M)" -lt 15 ]; }; then
-            if [ -n "$(git status --porcelain -- 'charts/*.svg')" ] || [ ! -f charts/clock.png ]; then
-              command -v rsvg-convert >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core; }
-              for svg in charts/*.svg; do rsvg-convert --width 1080 "$svg" -o "${svg%.svg}.png"; done
-            fi
+          if [ ! -f charts/clock.png ] || [ "$(date -u +%H)" = "22" ]; then
+            command -v rsvg-convert >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core; }
+            for svg in charts/*.svg; do rsvg-convert --width 1080 "$svg" -o "${svg%.svg}.png"; done
           fi
       - name: Save what changed
         if: always()
