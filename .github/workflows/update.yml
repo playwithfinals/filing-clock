@@ -29,7 +29,7 @@ jobs:
         if: always()
         continue-on-error: true
         run: |
-          if [ ! -f charts/clock.png ] || [ "$(date -u +%H)" = "22" ]; then
+          if true; then
             command -v rsvg-convert >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq librsvg2-bin fonts-dejavu-core; }
             for svg in charts/*.svg; do rsvg-convert --width 1080 "$svg" -o "${svg%.svg}.png"; done
           fi
