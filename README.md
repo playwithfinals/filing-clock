@@ -4,7 +4,7 @@
 
 Every public company in the US has to report what it is doing to the SEC, the government's market regulator, and
 the SEC publishes each report the moment it accepts it. I wanted to watch that happen, so I built a clock for it.
-A small script checks the SEC every 15 minutes for new filings from companies I'm curious about (Apple, Nvidia,
+A small script checks the SEC a few times a day for new filings from companies I'm curious about (Apple, Nvidia,
 Tesla, Take-Two, Rocket Lab, Nasdaq itself, SpaceX once it trades, and a few more), then redraws the charts on this page. It runs by itself on GitHub.
 
 ![A 24-hour clock of SEC filings by time of day](charts/clock.svg)
@@ -95,7 +95,7 @@ filings this number is unreliable (Kim and Jo, 2016), so a company needs at leas
 
 ## How it works
 
-1. Every 15 minutes a GitHub Action runs `python -m filingclock update` ([the workflow](.github/workflows/update.yml)).
+1. A few times a day, a GitHub Action runs `python -m filingclock update` ([the workflow](.github/workflows/update.yml)).
 2. It asks the SEC's public API for each company's recent filings. That is about 13 requests, far under the SEC's
    limit of 10 a second.
 3. New filings go into `data/filings.csv`. Each filing has a unique accession number, so nothing is stored twice, and
