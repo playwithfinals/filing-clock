@@ -38,25 +38,25 @@ hour. Orange bars are while the stock market is open (9:30 am to 4 pm), blue bar
 
 | Company | Last 90 days | Today | Today vs usual | Rhythm |
 |---|---|---|---|---|
-| META (Meta Platforms, Inc.) | 76 | 0 | weekend | mixed (+0.18) |
-| GOOGL (Alphabet Inc.) | 60 | 0 | weekend | bursty (+0.39) |
-| MSFT (MICROSOFT CORP) | 53 | 0 | weekend | mixed (+0.26) |
-| WMT (Walmart Inc.) | 51 | 0 | weekend | mixed (+0.27) |
-| PLTR (Palantir Technologies Inc.) | 43 | 0 | weekend | mixed (+0.21) |
-| DIS (Walt Disney Co) | 40 | 0 | weekend | mixed (+0.30) |
-| AMZN (AMAZON COM INC) | 36 | 0 | weekend | bursty (+0.42) |
-| NDAQ (NASDAQ, INC.) | 36 | 0 | weekend | mixed (+0.15) |
-| NFLX (NETFLIX INC) | 36 | 0 | weekend | bursty (+0.51) |
-| AAPL (Apple Inc.) | 34 | 0 | weekend | mixed (-0.04) |
-| AMD (ADVANCED MICRO DEVICES INC) | 32 | 0 | weekend | bursty (+0.31) |
-| NVDA (NVIDIA CORP) | 31 | 0 | weekend | mixed (+0.29) |
-| TSLA (Tesla, Inc.) | 30 | 0 | weekend | mixed (+0.02) |
-| RKLB (Rocket Lab Corp) | 29 | 0 | weekend | bursty (+0.30) |
-| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 27 | 0 | weekend | mixed (+0.18) |
-| UBER (Uber Technologies, Inc) | 25 | 0 | weekend | bursty (+0.39) |
-| SPCX (SPACE EXPLORATION TECHNOLOGIES CORP) | 14 | 0 | weekend | not enough filings yet |
-| COIN (Coinbase Global, Inc.) | 11 | 0 | weekend | not enough filings yet |
-| INTC (INTEL CORP) | 7 | 0 | weekend | not enough filings yet |
+| META (Meta Platforms, Inc.) | 76 | 0 | SEC closed | mixed (+0.18) |
+| GOOGL (Alphabet Inc.) | 60 | 0 | SEC closed | bursty (+0.39) |
+| MSFT (MICROSOFT CORP) | 53 | 0 | SEC closed | mixed (+0.26) |
+| WMT (Walmart Inc.) | 51 | 0 | SEC closed | mixed (+0.27) |
+| PLTR (Palantir Technologies Inc.) | 43 | 0 | SEC closed | mixed (+0.21) |
+| DIS (Walt Disney Co) | 40 | 0 | SEC closed | mixed (+0.30) |
+| AMZN (AMAZON COM INC) | 36 | 0 | SEC closed | bursty (+0.42) |
+| NDAQ (NASDAQ, INC.) | 36 | 0 | SEC closed | mixed (+0.15) |
+| NFLX (NETFLIX INC) | 36 | 0 | SEC closed | bursty (+0.51) |
+| AAPL (Apple Inc.) | 34 | 0 | SEC closed | mixed (-0.04) |
+| AMD (ADVANCED MICRO DEVICES INC) | 32 | 0 | SEC closed | bursty (+0.31) |
+| NVDA (NVIDIA CORP) | 31 | 0 | SEC closed | mixed (+0.29) |
+| TSLA (Tesla, Inc.) | 30 | 0 | SEC closed | mixed (+0.02) |
+| RKLB (Rocket Lab Corp) | 29 | 0 | SEC closed | bursty (+0.30) |
+| TTWO (TAKE TWO INTERACTIVE SOFTWARE INC) | 27 | 0 | SEC closed | mixed (+0.18) |
+| UBER (Uber Technologies, Inc) | 25 | 0 | SEC closed | bursty (+0.39) |
+| SPCX (SPACE EXPLORATION TECHNOLOGIES CORP) | 14 | 0 | SEC closed | not enough filings yet |
+| COIN (Coinbase Global, Inc.) | 11 | 0 | SEC closed | not enough filings yet |
+| INTC (INTEL CORP) | 7 | 0 | SEC closed | not enough filings yet |
 <!-- live:end -->
 
 *This part is rewritten by the script every time something new arrives.*
